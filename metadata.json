@@ -1,0 +1,6 @@
+{
+  "name": "OfferTrust",
+  "description": "AI-powered recruitment offer verification, trusted company registry, duplicate detection, consent-based salary transparency, and evidence-backed fraud reporting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
